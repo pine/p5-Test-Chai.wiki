@@ -1,1 +1,5 @@
-Welcome to the p5-Test-Chai wiki!
+Compatibility with Test::Chai and Chai
+
+## Syntax
+
+### Assertions
