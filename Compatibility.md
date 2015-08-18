@@ -2,7 +2,7 @@ Compatibility with Test::Chai and Chai
 
 ## Syntax
 
-### Assertions
+## Assertions
 
 |name|Chai|Test::Chai|
 |----|----|----------|
@@ -15,6 +15,24 @@ Compatibility with Test::Chai and Chai
 |ok|○|○|
 |true|○|○|
 |false|○|○|
-|null|○||
+|**null**|○||
 |undefined|○|○|
-|undef||○|
+|**undef**||○|
+|NaN|○|○|
+|exist|○|○|
+|empty|○|○|
+|**arguments, Arguments**|○||
+|equal, equals, eq|○|○|
+|eq, eql|○|○|
+|above, gt, greaterThan|○|○|
+|least, gte|○|○|
+|**below, lt, lessThan**|○||
+|**most, lte**|○||
+|within|○|○|
+|**instanceof, instanceOf**|○||
+|property|○||
+|**ownProperty, haveOwnProperty**|○||
+|**ownPropertyDescriptor, haveOwnPropertyDescriptor**|○||
+|length, lengthOf|○|○|
+|match, matchs|○|○|
+|string|○|○|
