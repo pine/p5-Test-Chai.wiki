@@ -11,5 +11,10 @@ Compatibility with Test::Chai and Chai
 |any|○|○|
 |all|○|○|
 |an, a|○|○|
-|include, includes|○|○|
-|contain, contains|○|○|
+|include, includes, contain, contains|○|○|
+|ok|○|○|
+|true|○|○|
+|false|○|○|
+|null|○||
+|undefined|○|○|
+|undef||○|
