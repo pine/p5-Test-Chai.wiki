@@ -3,6 +3,7 @@ Compatibility with Test::Chai and Chai
 ## Syntax
 
 ## Assertions
+WIP
 
 |name|Chai|Test::Chai|
 |----|:--:|:--------:|
@@ -37,3 +38,16 @@ Compatibility with Test::Chai and Chai
 |length, lengthOf|○|○|
 |match, matchs|○|○|
 |string|○|○|
+|keys, key|||
+|throw, throws, Throw|||
+|respondTo, respondsTo|||
+|itself|||
+|satisfy, satisfies|||
+|closeTo|||
+|members|||
+|change, changes|||
+|increase, increases|||
+|decrease, decreases|||
+|extensible|||
+|sealed|||
+|frozen|||
