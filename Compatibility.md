@@ -7,7 +7,8 @@ WIP
 
 |name|Chai|Test::Chai|
 |----|:--:|:--------:|
-|to, be, been, is, and, has, have, with, that, which, at, of, same|○|○|
+|to, be, been, is, and, has, have|○|○|
+|with, that, which, at, of, same|○|○|
 |not|○|○|
 |deep|○|○|
 |any|○|○|
@@ -31,7 +32,7 @@ WIP
 |**below, lt, lessThan**|○||
 |**most, lte**|○||
 |within|○|○|
-|**instanceof, instanceOf**|○||
+|instanceof, instanceOf|○|○|
 |property|○||
 |**ownProperty, haveOwnProperty**|○||
 |**ownPropertyDescriptor, haveOwnPropertyDescriptor**|○||
