@@ -39,7 +39,7 @@ WIP
 |**ownProperty, haveOwnProperty**|○||
 |**ownPropertyDescriptor, haveOwnPropertyDescriptor**|○||
 |length, lengthOf|○|○|
-|match, matchs|○|○|
+|match, matches|○|○|
 |string|○|○|
 |keys, key|○|○|
 |throw, throws, Throw|○||
