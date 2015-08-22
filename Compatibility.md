@@ -31,7 +31,7 @@ WIP
 |eq, eql|○|○|
 |above, gt, greaterThan|○|○|
 |least, gte|○|○|
-|**below, lt, lessThan**|○||
+|below, lt, lessThan|○|○|
 |**most, lte**|○||
 |within|○|○|
 |instanceof, instanceOf|○|○|
