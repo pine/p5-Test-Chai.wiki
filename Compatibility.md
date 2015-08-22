@@ -5,8 +5,8 @@ Compatibility with Test::Chai and Chai
 ## Assertions
 WIP
 
-|name|Chai|Test::Chai|*|
-|----|:--:|:--------:|--|
+|name|Chai|Test::Chai| * |
+|----|:--:|:--------:|---|
 |to, be, been|○|○|
 |is, and, has, have|○|○|
 |with, that, which, at|○|○|
