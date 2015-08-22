@@ -43,9 +43,9 @@ WIP
 |respondTo, respondsTo|○||
 |itself|○||
 |satisfy, satisfies|○|○|
-|closeTo|||
-|members|||
-|change, changes|||
+|closeTo|○||
+|members|○||
+|change, changes|○||
 |increase, increases|○|○|
 |decrease, decreases|○|○|
 |**extensible**|○||
