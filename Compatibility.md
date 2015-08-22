@@ -43,7 +43,7 @@ WIP
 |respondTo, respondsTo|○||
 |itself|○||
 |satisfy, satisfies|○|○|
-|closeTo|○||
+|closeTo|○|○|
 |members|○||
 |change, changes|○||
 |increase, increases|○|○|
