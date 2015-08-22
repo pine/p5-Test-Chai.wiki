@@ -44,7 +44,7 @@ WIP
 |keys, key|○|○|
 |throw, throws, Throw|○||
 |respondTo, respondsTo|○||
-|itself|○||
+|itself|○|○|
 |satisfy, satisfies|○|○|
 |closeTo|○|○|
 |members|○||
