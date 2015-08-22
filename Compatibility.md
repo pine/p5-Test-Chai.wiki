@@ -32,7 +32,7 @@ WIP
 |above, gt, greaterThan|○|○|
 |least, gte|○|○|
 |below, lt, lessThan|○|○|
-|**most, lte**|○||
+|most, lte|○|○|
 |within|○|○|
 |instanceof, instanceOf|○|○|
 |property|○||
