@@ -38,16 +38,16 @@ WIP
 |length, lengthOf|○|○|
 |match, matchs|○|○|
 |string|○|○|
-|keys, key|||
-|throw, throws, Throw|||
-|respondTo, respondsTo|||
-|itself|||
-|satisfy, satisfies|||
+|keys, key|○|○|
+|throw, throws, Throw|○||
+|respondTo, respondsTo|○||
+|itself|○||
+|satisfy, satisfies|○|○|
 |closeTo|||
 |members|||
 |change, changes|||
-|increase, increases|||
-|decrease, decreases|||
-|extensible|||
-|sealed|||
-|frozen|||
+|increase, increases|○|○|
+|decrease, decreases|○|○|
+|**extensible**|○||
+|**sealed**|○||
+|**frozen**|○||
