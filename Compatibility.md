@@ -26,7 +26,7 @@ WIP
 |NaN|○|○|
 |exist|○|○|
 |empty|○|○|
-|**arguments, Arguments**|○||
+|**arguments, Arguments**|○||[*](#assert_arguments)|
 |equal, equals, eq|○|○|
 |eq, eql|○|○|
 |above, gt, greaterThan|○|○|
@@ -58,3 +58,6 @@ WIP
 ### Note
 #### <a name="assert_null"> null
 Perl doesn't have null value.
+
+#### <a name="assert_arguments"> arguments, Arguments
+Perl doesn't have arguments object.
