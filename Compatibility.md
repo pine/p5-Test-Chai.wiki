@@ -20,7 +20,7 @@ WIP
 |ok|○|○|
 |true|○|○|
 |false|○|○|
-|**null**|○||
+|**null**|○||[*](#assert_null)|
 |undefined|○|○|
 |**undef**||○|
 |NaN|○|○|
@@ -54,3 +54,7 @@ WIP
 |**extensible**|○||
 |**sealed**|○||
 |**frozen**|○||
+
+### Note
+#### <a name="assert_null"> null
+Perl doesn't have null value.
