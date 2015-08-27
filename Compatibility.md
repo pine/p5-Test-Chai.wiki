@@ -36,8 +36,10 @@ WIP
 |within|○|○|
 |instanceof, instanceOf|○|○|
 |property|○||
-|**ownProperty, haveOwnProperty**|○||
-|**ownPropertyDescriptor, haveOwnPropertyDescriptor**|○||
+|**ownProperty**|○||[*](#assert_own_property)|
+|**haveOwnProperty**|○||[*](#assert_own_property)|
+|**ownPropertyDescriptor**|○||[*](#assert_property_descriptor)|
+|**haveOwnPropertyDescriptor**|○||[*](#assert_property_descriptor)|
 |length, lengthOf|○|○|
 |match, matches|○|○|
 |string|○|○|
@@ -61,3 +63,9 @@ Perl doesn't have null value.
 
 #### <a name="assert_arguments"> arguments, Arguments
 Perl doesn't have arguments object.
+
+#### <a name="assert_own_property"> ownProperty, haveOwnProperty
+Perl doesn't have JavaScript's prototype chain.
+
+#### <a name="assert_property_descriptor"> ownPropertyDescriptor, haveOwnPropertyDescriptor
+Perl doesn't have JavaScript's prototype chain.
