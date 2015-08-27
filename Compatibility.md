@@ -5,7 +5,7 @@ Compatibility with Test::Chai and Chai
 ## Assertions
 WIP
 
-|name|Chai|Test::Chai| * |
+|name|Chai|Test::Chai|Note|
 |----|:--:|:--------:|---|
 |to, be, been|○|○|
 |is, and, has, have|○|○|
@@ -20,13 +20,13 @@ WIP
 |ok|○|○|
 |true|○|○|
 |false|○|○|
-|**null**|○||[*](#assert_null)|
+|**null**|○||[Note](#assert_null)|
 |undefined|○|○|
 |**undef**||○|
 |NaN|○|○|
 |exist|○|○|
 |empty|○|○|
-|**arguments, Arguments**|○||[*](#assert_arguments)|
+|**arguments, Arguments**|○||[Note](#assert_arguments)|
 |equal, equals, eq|○|○|
 |eq, eql|○|○|
 |above, gt, greaterThan|○|○|
@@ -36,10 +36,10 @@ WIP
 |within|○|○|
 |instanceof, instanceOf|○|○|
 |property|○||
-|**ownProperty**|○||[*](#assert_own_property)|
-|**haveOwnProperty**|○||[*](#assert_own_property)|
-|**ownPropertyDescriptor**|○||[*](#assert_property_descriptor)|
-|**haveOwnPropertyDescriptor**|○||[*](#assert_property_descriptor)|
+|**ownProperty**|○||[Note](#assert_own_property)|
+|**haveOwnProperty**|○||[Note](#assert_own_property)|
+|**ownPropertyDescriptor**|○||[Note](#assert_property_descriptor)|
+|**haveOwnPropertyDescriptor**|○||[Note](#assert_property_descriptor)|
 |length, lengthOf|○|○|
 |match, matches|○|○|
 |string|○|○|
