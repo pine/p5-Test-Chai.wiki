@@ -35,7 +35,7 @@ WIP
 |most, lte|○|○|
 |within|○|○|
 |instanceof, instanceOf|○|○|
-|property|○||
+|property|○|○|
 |**ownProperty**|○||[Note](#assert_own_property)|
 |**haveOwnProperty**|○||[Note](#assert_own_property)|
 |**ownPropertyDescriptor**|○||[Note](#assert_property_descriptor)|
