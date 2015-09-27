@@ -16,7 +16,8 @@ WIP
 |any|○|○|
 |all|○|○|
 |an, a|○|○|
-|include, includes, contain, contains|○|○|
+|include, includes|○|○|
+|contain, contains|○|○|
 |ok|○|○|
 |true|○|○|
 |false|○|○|
