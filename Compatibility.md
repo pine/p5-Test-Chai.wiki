@@ -51,7 +51,7 @@ WIP
 |satisfy, satisfies|○|○|
 |closeTo|○|○|
 |members|○||
-|change, changes|○||
+|change, changes|○|○|
 |increase, increases|○|○|
 |decrease, decreases|○|○|
 |**extensible**|○||
