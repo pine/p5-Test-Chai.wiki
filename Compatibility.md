@@ -50,7 +50,7 @@ WIP
 |itself|○|○|
 |satisfy, satisfies|○|○|
 |closeTo|○|○|
-|members|○||
+|members|○|○|
 |change, changes|○|○|
 |increase, increases|○|○|
 |decrease, decreases|○|○|
