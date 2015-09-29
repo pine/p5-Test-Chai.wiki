@@ -46,7 +46,7 @@ WIP
 |string|○|○|
 |keys, key|○|○|
 |throw, throws, Throw|○||
-|respondTo, respondsTo|○||
+|respondTo, respondsTo|○|○|
 |itself|○|○|
 |satisfy, satisfies|○|○|
 |closeTo|○|○|
