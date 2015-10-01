@@ -1,4 +1,4 @@
-Compatibility with Test::Chai and Chai
+Compatibility with Test::Chai and [Chai](http://chaijs.com/)
 
 ## Syntax
 
