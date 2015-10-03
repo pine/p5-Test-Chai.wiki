@@ -3,7 +3,6 @@ Compatibility with Test::Chai (ported) and [Chai](http://chaijs.com/) (original)
 ## Syntax
 
 ## Assertions
-WIP
 
 |name|Chai|Test::Chai|Note|
 |----|:--:|:--------:|---|
