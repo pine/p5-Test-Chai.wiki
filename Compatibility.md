@@ -3,6 +3,7 @@ Compatibility with Test::Chai (ported) and [Chai](http://chaijs.com/) (original)
 ## Syntax
 
 ## Assertions
+Test::Chai implements over 82 % APIs in [Chai](http://chaijs.com/).
 
 |name|Chai|Test::Chai|Note|
 |----|:--:|:--------:|---|
